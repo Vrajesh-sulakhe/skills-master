@@ -66,6 +66,7 @@ Once the process workflow is initialized by Superpowers, the agent **automatical
 | Analyzed Prompt Intent / Keyword | Auto-Triggered Global Skill | Master Source / Reference |
 | :--- | :--- | :--- |
 | **Spec-Driven Dev, GSD lifecycle, `.planning/`** | `get-shit-done` / `gsd-*` | [`open-gsd/gsd-core`](https://github.com/open-gsd/gsd-core) (72 SDD skills) |
+| **High Code Quality, Reviews & Modernization** | `high-code-quality` | [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official) (85 official skills) |
 | **Bootstrap 5/6, styling, components, migration** | `bootstrap-all-rounder` | [`twbs/bootstrap`](https://github.com/twbs/bootstrap) (11 modular skills) |
 | **Fullstack app building, SaaS, scaffolds** | `app-builder`, `senior-fullstack` | [`sickn33/agentic-awesome-skills`](https://github.com/sickn33/agentic-awesome-skills) |
 | **Modern UI/UX design, dark mode, high-fidelity** | `ui-ux-pro-max`, `superdesign`, `oil-ui` | [`superdesigndev/superdesign-skill`](https://github.com/superdesigndev/superdesign-skill), [`oil-ui`](https://github.com/oil-oil/oil-ui) |

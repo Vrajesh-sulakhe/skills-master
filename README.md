@@ -15,6 +15,7 @@ A centralized, production-grade repository for managing, scaffolding, and auto-r
    - Built to run on **any agent harness**: Claude Code, Cursor, Codex, Antigravity/Gemini CLI, Windsurf, OpenCode, Aider, and Ralph Loop.
    - Installs universally with the open Agent Skills standard (`npx skills add <repo>`).
 3. **Master Routing Catalogs**: Consolidates massive skill frameworks into streamlined master entry points:
+   - [`high-code-quality`](.agents/skills/high-code-quality/SKILL.md): Master router for all 85 skills from Anthropic's official plugins (`claude-plugins-official`).
    - [`get-shit-done`](.agents/skills/get-shit-done/SKILL.md): Master router for all 72 GSD Core spec-driven development skills.
    - [`bootstrap-all-rounder`](.agents/skills/bootstrap-all-rounder/SKILL.md): Master router for all 11 official Bootstrap framework skills.
 4. **Autonomous Execution Loops**: Fully configured integration with [Ralph Loop for Antigravity](https://github.com/abhishekbhakat/ralph-loop-for-antigravity) driven by `PRD.md`, `progress.txt`, and `prompt.md`.
@@ -33,7 +34,8 @@ skills-master/
 ├── .agents/
 │   └── skills/                  # Installed & consolidated master skills
 │       ├── bootstrap-all-rounder/ # Master Bootstrap router (11 skills)
-│       └── get-shit-done/       # Master GSD Core router (72 skills)
+│       ├── get-shit-done/       # Master GSD Core router (72 skills)
+│       └── high-code-quality/   # Master Official Anthropic router (85 skills)
 ├── .vscode/
 │   └── settings.json            # Ralph Loop workspace configuration
 ├── antigravity-skill-creator.md # System prompt for authoring new Antigravity skills
