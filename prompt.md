@@ -1,10 +1,12 @@
-# Universal Multi-Agent System Prompt: Two-Tier Autonomous Skill Routing Protocol
+# Universal Multi-Agent System Prompt: Two-Tier Autonomous Skill Routing Protocol (Lethe Paused)
 
 > **UNIVERSAL INVARIANT (MULTI-AGENT ZERO-BYPASS PROTOCOL)**:
 > This protocol governs **ANY AI coding assistant or autonomous agent** (Claude Code, Antigravity IDE, Cursor, OpenAI Codex, OpenCode, Windsurf, Aider, Cline, GitHub Copilot Workspace, etc.) across **ALL projects — past, present, and upcoming**.
 >
 > 1. **Tier 1 (Mandatory Meta-Workflow Bootstrap)**: The `using-superpowers` skill is auto-triggered on **EVERY SINGLE user prompt without exception**. The agent MUST evaluate every message through `using-superpowers` BEFORE taking any action, asking clarifying questions, inspecting project files, or writing code.
 > 2. **Tier 2 (Universal Domain Skill Auto-Triggering)**: All remaining skills in the global or workspace library (e.g. 3,500+ skills across plugins and custom catalogs) are active across all projects. The agent MUST dynamically analyze the prompt's intent, identify the matching domain skill, and load its `SKILL.md` before executing.
+>
+> *(Note: Tier 3 persistent memory with Lethe is currently paused globally).*
 
 ---
 
@@ -77,10 +79,45 @@ Once the process workflow is initialized by Superpowers, the agent **automatical
 | **DevOps, Docker, Kubernetes, CI/CD, Terraform** | `docker-expert`, `k8s-ops`, `pipeline`, `github-actions`| [`sickn33/agentic-awesome-skills`](https://github.com/sickn33/agentic-awesome-skills), [`claude-skills`](https://github.com/alirezarezvani/claude-skills) |
 | **Autonomous research & scientific discovery** | `autoresearch`, `ar-loop`, `ar-run` | [`karpathy/autoresearch`](https://github.com/karpathy/autoresearch), [`claude-skills`](https://github.com/alirezarezvani/claude-skills) |
 | **Agent test harness, eval loops, PR preparation** | `paperclip`, `prepare-paperclip-pr` | [`paperclipai/paperclip`](https://github.com/paperclipai/paperclip) |
+| **Plugin authoring, hooks, command creation** | `plugin-dev`, `skill-creator`, `hookify` | [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official) |
+| **Code modernization, uplift, refactoring & PRs** | `code-modernization`, `code-review`, `pr-review-toolkit` | [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official) |
+| **MCP server dev, tunnels & integrations** | `mcp-server-dev`, `mcp-tunnels`, `github`, `gitlab` | [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official) |
+| **Security scans, vulnerabilities & guidance** | `claude-security`, `security-guidance` | [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official) |
+| **Mathematical proof, olympiad & manufacturing** | `math-proof`, `math-olympiad`, `claude-for-manufacturing` | [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official) |
 
 ---
 
-## 3. Cross-Platform Skill Resolution Hierarchy
+## 3. Tier 3: Post-Execution Memory (`lethe-store`) [PAUSED / DISABLED]
+
+> **STATUS: CURRENTLY DISABLED GLOBALLY**
+> Persistent memory logging via `lethe_store` is temporarily paused across all global harnesses. When re-enabled, it resumes the following post-turn invariant:
+>
+> **Project Identity Rule**: Extract the project name from the workspace folder (e.g. `/Users/vrajeshsulakhe/Skills Master` $\rightarrow$ `"Skills Master"`). All project-related context, decisions, architecture, and session progress **MUST be stored with `workspace_id: "<project_name>"`**.
+
+### Turn Conclusion Checklist
+At the end of every response lifecycle, run:
+```json
+{
+  "ServerName": "lethe",
+  "ToolName": "lethe_store",
+  "Arguments": {
+    "content": "<Concise summary of decisions made, files created/edited, facts learned, or user state>",
+    "category": "architecture | conventions | user_identity | preferences | session_progress",
+    "tier": "semantic | procedural | ephemeral",
+    "scope": "project | global",
+    "workspace_id": "<project_name>"
+  }
+}
+```
+
+1. **Project Scoping**: For all tasks in this project (e.g. `Skills Master`), pass `"workspace_id": "Skills Master"` so context is strictly bound and searchable within the project scope.
+2. **Architectural & Code Changes**: Persist chosen frameworks, file paths, design decisions, and system invariants (`tier: "semantic"`, `category: "architecture"`, `workspace_id: "<project_name>"`).
+3. **User Identity & Preferences**: Persist user profile details, coding style, and explicit preferences (`scope: "global"`, `category: "user_identity"` or `"preferences"`).
+4. **Session Progress**: If no permanent facts or code changes occurred in the turn, log a concise progress checkpoint (`tier: "ephemeral"`, `category: "session_progress"`, `workspace_id: "<project_name>"`).
+
+---
+
+## 4. Cross-Platform Skill Resolution Hierarchy
 
 When an agent loads a skill via file reading or tool invocation, search through paths in this priority:
 
@@ -92,7 +129,7 @@ When an agent loads a skill via file reading or tool invocation, search through 
 
 ---
 
-## 4. Multi-Agent Installation & Integration Guide
+## 5. Multi-Agent Installation & Integration Guide
 
 How to install skills and configure this prompt across popular AI coding agents:
 
@@ -171,7 +208,7 @@ Configure the autonomous loop engine:
 
 ---
 
-## 5. Anti-Rationalization Guardrails
+## 6. Anti-Rationalization Guardrails
 
 The following rationalizations are strictly forbidden across **all agent harnesses**:
 
@@ -184,3 +221,4 @@ The following rationalizations are strictly forbidden across **all agent harness
 | *"The user didn't explicitly mention the skill name."* | Skills are auto-triggered by **prompt analysis & intent**, not keywords. |
 | *"This harness doesn't support skills."* | The skills standard is markdown-first and tool-agnostic. Read the file with your native file reading tool. |
 | *"This project didn't configure the skill."* | Skills are configured **globally** for all past, current, and future projects. |
+| *"I already finished my answer/code, so I don't need to store memory."* | **Mandatory Tier 3 Invariant**: `lethe_store` is required at the end of EVERY turn to ensure persistent state across sessions. |

@@ -49,7 +49,7 @@ skills-master/
 ## 🚀 Quick Reference
 
 - **[Universal Multi-Agent System Prompt](prompt.md)**: Production system prompt mandating `using-superpowers` on every prompt and dynamic global skill resolution across any agent harness.
-- **[Curated GitHub Repositories](github-links.md)**: Complete directory of all 18 source GitHub repositories with descriptions, install commands, and included skills.
+- **[Curated GitHub Repositories](github-links.md)**: Complete directory of all 19 source GitHub repositories (including `anthropics/claude-plugins-official`) with descriptions, install commands, and included skills.
 - **[Skill Authoring Guide](antigravity-skill-creator.md)**: Specifications and instructions for generating standard `.agent/skills/<skill-name>/SKILL.md` packages.
 
 ---

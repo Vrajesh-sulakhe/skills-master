@@ -38,6 +38,15 @@ This document contains all the GitHub repositories collected and configured to b
   agy plugin install alirezarezvani/claude-skills
   ```
 
+### [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)
+* **Description:** Anthropic's official directory of production-ready plugins, development tools, MCP integrations, and language servers for AI coding agents. Includes 57 official plugins covering modernization, security, PR reviews, hookify, LSP language intelligence, MCP servers, and full-stack integrations.
+* **Key Skills:** `plugin-dev`, `skill-creator`, `hookify`, `claude-security`, `code-modernization`, `code-review`, `code-simplifier`, `commit-commands`, `pr-review-toolkit`, `mcp-server-dev`, `mcp-tunnels`, `math-proof`, `math-olympiad`, `claude-for-manufacturing`, `session-report`, `project-artifact`, `receipts`, `playground`, plus LSPs (`typescript-lsp`, `pyright-lsp`, `rust-analyzer-lsp`, `gopls-lsp`, `clangd-lsp`, `csharp-lsp`) and MCP integrations (`github`, `gitlab`, `linear`, `asana`, `discord`, `telegram`, `playwright`, `terraform`).
+* **Installation:**
+  ```bash
+  # Cloned & installed via agy plugin install
+  agy plugin install <path-to-plugin>
+  ```
+
 ### [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
 * **Description:** Official engineering and architecture skills created by Addy Osmani for senior software developers, emphasizing incremental implementation, clean code, and robust debugging.
 * **Key Skills:** `spec-driven-development`, `incremental-implementation`, `test-driven-development`, `debugging-and-error-recovery`, `code-review-and-quality`, `code-simplification`, `api-and-interface-design`, `frontend-ui-engineering`.
@@ -166,6 +175,7 @@ This document contains all the GitHub repositories collected and configured to b
 | **Meta-Workflow** | [`obra/superpowers`](https://github.com/obra/superpowers) | Mandatory cognitive & quality workflows |
 | **Lifecycle & SDD** | [`open-gsd/gsd-core`](https://github.com/open-gsd/gsd-core) | Spec-driven development (`get-shit-done`) |
 | **Global Skills** | [`sickn33/agentic-awesome-skills`](https://github.com/sickn33/agentic-awesome-skills) | 2,700+ full-stack, security & AI skills |
+| **Official Anthropic**| [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official) | 57 official plugins (LSP, security, modernization, PRs, MCP) |
 | **Engineering Ops** | [`alirezarezvani/claude-skills`](https://github.com/alirezarezvani/claude-skills) | Architecture, C-suite reviews & DevOps |
 | **Senior Dev** | [`addyosmani/agent-skills`](https://github.com/addyosmani/agent-skills) | TDD, specs, code quality & simplification |
 | **Frontend Toolkit**| [`twbs/bootstrap`](https://github.com/twbs/bootstrap) | Bootstrap 5/6 components & migrations |
