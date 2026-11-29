@@ -142,6 +142,14 @@ This document contains all the GitHub repositories collected and configured to b
   agy plugin install Vrajesh-sulakhe/rea
   ```
 
+### [chtc66/academic-skills](https://github.com/chtc66/academic-skills)
+* **Description:** A curated collection of academic research and paper evaluation skills for AI coding agents. Grounded gap analysis, problem framing, research bottlenecks, and experiment hypothesis generation without forced novelty claims.
+* **Key Skills:** `research-gap-finder` (includes `agents/` and `references/` for problem framing and gap analysis).
+* **Installation:**
+  ```bash
+  npx skills add https://github.com/chtc66/academic-skills --skill research-gap-finder
+  ```
+
 ### [karpathy/autoresearch](https://github.com/karpathy/autoresearch)
 * **Description:** Andrej Karpathy's autonomous research iteration loop for AI agents. Formulates hypotheses, executes experiments, measures outcomes, and retains or discards modifications.
 * **Key Skills:** `autoresearch`.
@@ -189,6 +197,7 @@ This document contains all the GitHub repositories collected and configured to b
 | **Code Platform** | [`Zoo-Code-Org/Zoo-Code`](https://github.com/Zoo-Code-Org/Zoo-Code) | AI code intelligence platform |
 | **Binary Analysis**| [`Vrajesh-sulakhe/rea`](https://github.com/Vrajesh-sulakhe/rea) | Reverse engineering with Ghidra & IDA |
 | **AI Research** | [`karpathy/autoresearch`](https://github.com/karpathy/autoresearch) | Autonomous scientific & code experiments |
+| **Academic Research** | [`chtc66/academic-skills`](https://github.com/chtc66/academic-skills) | Grounded gap analysis & experiment framing (`research-gap-finder`) |
 | **Platform SDK** | [`google-antigravity/antigravity-sdk-python`](https://github.com/google-antigravity/antigravity-sdk-python) | Python SDK for Antigravity agents |
 | **Integrations** | [`ComposioHQ/awesome-claude-skills`](https://github.com/ComposioHQ/awesome-claude-skills) | Tooling & action integrations |
 
