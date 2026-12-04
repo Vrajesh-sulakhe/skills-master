@@ -79,6 +79,7 @@ Once the process workflow is initialized by Superpowers, the agent **automatical
 | **AI agents, RAG, vector DBs, LangGraph, CrewAI** | `ai-agents-architect`, `rag-engineer`, `crewai` | [`sickn33/agentic-awesome-skills`](https://github.com/sickn33/agentic-awesome-skills) |
 | **DevOps, Docker, Kubernetes, CI/CD, Terraform** | `docker-expert`, `k8s-ops`, `pipeline`, `github-actions`| [`sickn33/agentic-awesome-skills`](https://github.com/sickn33/agentic-awesome-skills), [`claude-skills`](https://github.com/alirezarezvani/claude-skills) |
 | **Autonomous research & scientific discovery** | `autoresearch`, `ar-loop`, `ar-run` | [`karpathy/autoresearch`](https://github.com/karpathy/autoresearch), [`claude-skills`](https://github.com/alirezarezvani/claude-skills) |
+| **Multi-LLM council, peer review & consensus** | `karpathy-llm-council` | [`karpathy/llm-council`](https://github.com/karpathy/llm-council) |
 | **Academic research gaps & literature bottlenecks** | `research-gap-finder` | [`chtc66/academic-skills`](https://github.com/chtc66/academic-skills) |
 | **Agent test harness, eval loops, PR preparation** | `paperclip`, `prepare-paperclip-pr` | [`paperclipai/paperclip`](https://github.com/paperclipai/paperclip) |
 | **Plugin authoring, hooks, command creation** | `plugin-dev`, `skill-creator`, `hookify` | [`anthropics/claude-plugins-official`](https://github.com/anthropics/claude-plugins-official) |

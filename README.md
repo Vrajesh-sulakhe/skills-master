@@ -36,6 +36,7 @@ skills-master/
 │       ├── bootstrap-all-rounder/ # Master Bootstrap router (11 skills)
 │       ├── get-shit-done/       # Master GSD Core router (72 skills)
 │       ├── high-code-quality/   # Master Official Anthropic router (85 skills)
+│       ├── karpathy-llm-council/ # 3-stage multi-LLM deliberation & OpenRouter app
 │       └── research-gap-finder/ # Grounded academic gap analysis & experiment framing
 ├── .vscode/
 │   └── settings.json            # Ralph Loop workspace configuration
@@ -52,7 +53,7 @@ skills-master/
 ## 🚀 Quick Reference
 
 - **[Universal Multi-Agent System Prompt](prompt.md)**: Production system prompt mandating `using-superpowers` on every prompt and dynamic global skill resolution across any agent harness.
-- **[Curated GitHub Repositories](github-links.md)**: Complete directory of all 20 source GitHub repositories (including `anthropics/claude-plugins-official` and `chtc66/academic-skills`) with descriptions, install commands, and included skills.
+- **[Curated GitHub Repositories](github-links.md)**: Complete directory of all 21 source GitHub repositories (including `anthropics/claude-plugins-official`, `chtc66/academic-skills`, and `karpathy/llm-council`) with descriptions, install commands, and included skills.
 - **[Skill Authoring Guide](antigravity-skill-creator.md)**: Specifications and instructions for generating standard `.agent/skills/<skill-name>/SKILL.md` packages.
 
 ---
